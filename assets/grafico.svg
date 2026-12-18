@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Buffer minutes per connection">
+<rect width="880" height="460" fill="#081120"/>
+<text x="70" y="34" fill="#eff6ff" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1810 · Flight Layover — buffer per connection</text>
+<text x="70" y="54" fill="#8fb0d8" font-family="system-ui,sans-serif" font-size="13">Fictional demo connections · 2026-12-18 · below zero = likely misconnect</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="382.0" x2="850" y2="382.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="386.0" fill="#8fb0d8" font-size="12" text-anchor="end">-60m</text>
+<line x1="70" y1="329.0" x2="850" y2="329.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="333.0" fill="#8fb0d8" font-size="12" text-anchor="end">0m</text>
+<line x1="70" y1="276.0" x2="850" y2="276.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="280.0" fill="#8fb0d8" font-size="12" text-anchor="end">60m</text>
+<line x1="70" y1="223.0" x2="850" y2="223.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="227.0" fill="#8fb0d8" font-size="12" text-anchor="end">120m</text>
+<line x1="70" y1="170.0" x2="850" y2="170.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="174.0" fill="#8fb0d8" font-size="12" text-anchor="end">180m</text>
+<line x1="70" y1="117.0" x2="850" y2="117.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="121.0" fill="#8fb0d8" font-size="12" text-anchor="end">240m</text>
+<line x1="70" y1="64.0" x2="850" y2="64.0" stroke="#1c3557" stroke-width="1"/><text x="60" y="68.0" fill="#8fb0d8" font-size="12" text-anchor="end">300m</text>
+<rect x="106.0" y="267.2" width="84.0" height="61.8" rx="7" fill="#60a5fa"/><text x="148.0" y="257.2" fill="#eff6ff" font-size="14" font-weight="bold" text-anchor="middle">+70m</text><text x="148.0" y="406" fill="#c7ddf7" font-size="13" text-anchor="middle">C1</text><text x="148.0" y="426" fill="#7d9cc4" font-size="10.5" text-anchor="middle">Lisbon LIS</text>
+<rect x="262.0" y="329.0" width="84.0" height="8.8" rx="7" fill="#f87171"/><text x="304.0" y="357.8" fill="#eff6ff" font-size="14" font-weight="bold" text-anchor="middle">-10m</text><text x="304.0" y="406" fill="#c7ddf7" font-size="13" text-anchor="middle">C2</text><text x="304.0" y="426" fill="#7d9cc4" font-size="10.5" text-anchor="middle">Madrid MAD</text>
+<rect x="418.0" y="240.7" width="84.0" height="88.3" rx="7" fill="#4ade80"/><text x="460.0" y="230.7" fill="#eff6ff" font-size="14" font-weight="bold" text-anchor="middle">+100m</text><text x="460.0" y="406" fill="#c7ddf7" font-size="13" text-anchor="middle">C3</text><text x="460.0" y="426" fill="#7d9cc4" font-size="10.5" text-anchor="middle">Frankfurt FRA</text>
+<rect x="574.0" y="298.1" width="84.0" height="30.9" rx="7" fill="#60a5fa"/><text x="616.0" y="288.1" fill="#eff6ff" font-size="14" font-weight="bold" text-anchor="middle">+35m</text><text x="616.0" y="406" fill="#c7ddf7" font-size="13" text-anchor="middle">C4</text><text x="616.0" y="426" fill="#7d9cc4" font-size="10.5" text-anchor="middle">Amsterdam AMS</text>
+<rect x="730.0" y="64.0" width="84.0" height="265.0" rx="7" fill="#4ade80"/><text x="772.0" y="54.0" fill="#eff6ff" font-size="14" font-weight="bold" text-anchor="middle">+300m</text><text x="772.0" y="406" fill="#c7ddf7" font-size="13" text-anchor="middle">C5</text><text x="772.0" y="426" fill="#7d9cc4" font-size="10.5" text-anchor="middle">Paris CDG</text>
+<line x1="70" y1="329.0" x2="850" y2="329.0" stroke="#f9fafb" stroke-width="2" stroke-dasharray="7 6"/>
+</g>
+</svg>
