@@ -1,0 +1,43 @@
+{
+  "minConnectMinutes": 45,
+  "connections": [
+    {
+      "id": "C1",
+      "airport": "Lisbon LIS",
+      "arrive": "08:10",
+      "depart": "10:40",
+      "international": true,
+      "checkedBag": true
+    },
+    {
+      "id": "C2",
+      "airport": "Madrid MAD",
+      "arrive": "12:05",
+      "depart": "13:00",
+      "terminalChange": true
+    },
+    {
+      "id": "C3",
+      "airport": "Frankfurt FRA",
+      "arrive": "15:20",
+      "depart": "18:50",
+      "international": true,
+      "separateTicket": true,
+      "checkedBag": true
+    },
+    {
+      "id": "C4",
+      "airport": "Amsterdam AMS",
+      "arrive": "20:15",
+      "depart": "21:35"
+    },
+    {
+      "id": "C5",
+      "airport": "Paris CDG",
+      "arrive": "23:40",
+      "depart": "06:20",
+      "terminalChange": true,
+      "international": true
+    }
+  ]
+}
